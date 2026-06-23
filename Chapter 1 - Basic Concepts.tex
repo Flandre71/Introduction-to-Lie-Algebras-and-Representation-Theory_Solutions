@@ -1,0 +1,106 @@
+\documentclass{article}
+\usepackage{geometry}
+\geometry{a4paper,scale=0.8}
+\usepackage[utf8]{inputenc}
+
+\usepackage{amsmath, amssymb}
+\usepackage{amsthm}
+\usepackage{enumitem}
+
+\newtheoremstyle{breakstyle}
+    {5pt}
+    {10pt}
+    {\normalfont}
+    {0pt}
+    {\bfseries}
+    {\newline\indent}
+    {0pt}
+    {\thmname{#1}\thmnumber{ #2}\thmnote{ \textbf{[#3]}}}
+\theoremstyle{breakstyle}
+\newtheorem{exercise}{Exercise}[section]
+\newtheorem{remark}{Remark}[section]
+
+\let\ker\relax
+\DeclareMathOperator{\ker}{Ker}
+\DeclareMathOperator{\ad}{Ad}
+
+\title{Chapter 1: Basic Concept}
+\author{Flandre}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Definitions and first examples}
+\begin{exercise}
+    \leavevmode \vspace{-\baselineskip}
+    \begin{enumerate}[label=({\roman*})]
+        \item \emph{Trivial}.
+        \item 
+            Denote the cannonical basis by $\left\{ e_{k} \right\} _{k=1}^{3}$,
+            we have
+            $$
+            [e_1e_2]=e_3,[e_2e_3]=e_1,[e_3e_1]=e_2
+            $$
+            the rest can be obtianed by the asymmetry property.
+    \end{enumerate}
+\end{exercise}
+
+\begin{exercise}
+    We only have to check the Jacobi identity:
+    $$
+    [x[yz]]+[y[zx]]+[z[xy]]= 0+0+0=0
+    $$
+    \qed
+\end{exercise}
+
+\begin{exercise}
+    Computing directly:
+    $$
+    \ad{x}(y)=-\ad{y}(x)=h
+    $$
+    $$
+    \ad{y}(h)=-\ad{h}(y)=2y
+    $$
+    $$
+    \ad{x}(h)=-\ad{h}(x)=-2x
+    $$
+    And from the base $\left\{ x,h,y \right\} $ we obtain the matrix
+    $$
+    \begin{cases}
+        \ad{x}\sim 
+            \begin{bmatrix} 
+                0 &-2 &0\\
+                0 &0  &1\\
+                0 &0  &0
+            \end{bmatrix} \\
+        \ad{h}\sim
+            \begin{bmatrix} 
+                2 &0 &0 \\
+                0 &0 &0 \\
+                0 &0 &-2
+            \end{bmatrix} \\
+        \ad{y}\sim
+            \begin{bmatrix} 
+                0  &0 &0\\
+                -1 &0 &0\\
+                0  &2 &0
+            \end{bmatrix} 
+    \end{cases}
+    $$
+\end{exercise}
+
+\begin{exercise}
+    Such Lie algebra can be obtianed by $[x,y]=x$.
+    Let
+    $$
+    x=\begin{bmatrix} 1 &0 \\ 0 &0 \end{bmatrix} ,y=\begin{bmatrix} 0 &-1 \\0 &0 \end{bmatrix} 
+    .$$
+    Done.
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+\end{document}
