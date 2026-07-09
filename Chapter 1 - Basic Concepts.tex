@@ -23,6 +23,9 @@
 \let\ker\relax
 \DeclareMathOperator{\ker}{Ker}
 \DeclareMathOperator{\ad}{Ad}
+\DeclareMathOperator{\der}{Der}
+\let\dim\relax
+\DeclareMathOperator{\dim}{Dim}
 
 \title{Chapter 1: Basic Concept}
 \author{Flandre}
@@ -117,5 +120,141 @@
 
 \section{Ideals and homomorphisms}
 
+\begin{exercise}
+    Notice: $\forall \delta\in \mathfrak{V},$
+    \begin{align*}
+        [\ad{x},\delta](y)
+        &= \left( \ad{x}\circ \delta-\delta\circ \ad{x} \right) (y) \\
+        &= [x,\delta(y)]-\delta\circ [x,y] \\
+        &= [x,\delta(y)]-[\delta(x),y]-[x,\delta(y)] \\
+        &= [-\delta(x),y]
+    \end{align*}
+    Therefore $[\ad{x},\delta]=-\ad{\delta{x}}$.
+    \qed
+\end{exercise}
+
+\begin{exercise}
+    Since elements in $[\mathfrak{gl}(n,F),\mathfrak{gl}(n,F)]$ all have trace
+    $0$, we know
+    $$
+    [\mathfrak{gl}(n,F),\mathfrak{gl}(n,F)]\subseteq \mathfrak{sl}(n,F)
+    $$
+
+    On the other hand, form \emph{Section 1.1.2} we know $\mathfrak{sl}(n,F)$
+    has basis $\left\{ e_{i,j} \right\}$ and $\left\{ e_{i,i}-e_{j,j} \right\}
+    $, where $i\neq j$. And we can have
+    $$
+    e_{i,j}=[e_{i,r},e_{r,j}]
+    $$
+    and
+    $$
+    e_{i,i}-e_{j,j}=[e_{i,j},e_{j,i}]
+    $$
+    \qed
+\end{exercise}
+
+\begin{exercise}[Trivial]
+\end{exercise}
+
+\begin{exercise}
+    Since $\dim{[L,L]}=1,\exists z\neq 0\in \mathsf{F},\text{s.t. }[L,L]=z\mathsf{F}$.
+    By linearality, w.l.o.g. we pick out basis $\left\{ x,y,z \right\} $ of the
+    lie algebra $L$ s.t. $[x,y]=z$.
+
+    Since $[L,L]\subseteq Z(L)$, we have
+    $$
+    [x,y]=z,[z,x]=0,[y,z]=0
+    $$
+    we can see such multiplication table determines a Lie algebra, since
+    $$
+    J(x,y,z) = [x,[y,z]] + [y,[z,x]] + [z,[x,y]] = [x,0] + [y,0] + [z,z] = 0
+    .$$
+    Also so such Lie algebra is unique.
+    \qed
+\end{exercise}
+
+\begin{exercise}
+    \leavevmode \vspace{-\baselineskip}
+    \begin{enumerate}[label=({\roman*})]
+        \item 
+            Pick out a basis $\left\{ x,y,z \right\} $ for $L$. Since $L=[L,L]$,
+            we have $$ [x,y]=cz,[y,z]=ax,[z,x]=by $$ Now, for any nonzero
+            subspace $K\subseteq L$, w.l.o.g. let $x\in K$, we'll have
+            $[x,y]=cz\in K,[z,x]=by\in K\Rightarrow \dim{K}=3$.
+        \item 
+            Since $\dim{\mathfrak{sl}(2,\mathsf{F})}=3$, done.
+    \end{enumerate}
+    \qed
+\end{exercise}
+
+\noindent\emph{(Remaining exercises in this section is temporarily skipped.)}
+
+\section{Solvable and nilpotent Lie algebras}
+
+\begin{exercise}
+    We'll prove them by induction.
+    \begin{enumerate}[label=({\roman*})]
+        \item 
+            \begin{align*}
+                [I^{\left( k \right) },L]
+                &= [[I^{\left( k-1 \right) },I^{\left( k-1 \right) }],I] \\
+                &= [I^{\left( k-1 \right) },[I^{\left( k-1 \right)
+                },L]]+[I^{\left( k-1 \right) },[L,I^{\left( k-1 \right) }]] \\
+                &= [I^{\left( k-1 \right) },[I^{\left( k-1 \right)},L]]
+                \text{(As a subspace)}
+            \end{align*}
+            By induction, we may assume $[I^{\left( k-1 \right)},L]\in I^{\left(
+            k-1\right) }$, and we'll have
+            $$
+            [I^{\left( k-1 \right) },L]\subseteq [I^{\left( k-1 \right)
+            },I^{\left( k-1 \right) }]=I^{\left( k \right) }
+            .$$
+            Done.
+        \item 
+            \emph{Just use the same method of Jacobi identity and induction,
+            skipped.}
+    \end{enumerate}
+    \qed
+\end{exercise}
+
+\begin{exercise}
+    \leavevmode \vspace{-\baselineskip}
+    \begin{enumerate}[label=({\roman*})]
+        \item 
+            When the chain condition is satisfied:
+
+            $L_{i}/L_{i+1}$ abelian implies $[L_{i},L_{i}]\subseteq L_{i+1}$,
+            from which solvability is trivial.
+        \item 
+            When $L$ is solvable:
+
+            We can let $L_{k}=L^{\left( k \right) }$, also trivial.
+    \end{enumerate}
+\end{exercise}
+
+\begin{exercise}[Trivial]
+\end{exercise}
+
+\begin{exercise}
+    \leavevmode \vspace{-\baselineskip}
+    \begin{enumerate}[label=({\roman*})]
+        \item 
+            The solvability case: Consider the adjoint map
+            $$
+            \ad:L\longrightarrow \der{L}
+            $$
+            $$
+            x\longmapsto \ad{x}
+            $$
+            Since $\ker{\ad}=Z(L)$, we have
+            $$
+            \ad{L}\cong L /Z(L)
+            $$
+            Use \emph{Proposition 3.1} and we're done.
+        \item 
+            The nilpotency case: Literally the same.
+    \end{enumerate}
+    \qed
+\end{exercise}
 
 \end{document}
