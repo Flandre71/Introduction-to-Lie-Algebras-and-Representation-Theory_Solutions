@@ -1,0 +1,170 @@
+\documentclass{article}
+\usepackage{geometry}
+\geometry{a4paper,scale=0.8}
+\usepackage[utf8]{inputenc}
+
+\usepackage{amsmath, amssymb}
+\usepackage{amsthm}
+\usepackage{enumitem}
+
+\newtheoremstyle{breakstyle}
+    {5pt}
+    {10pt}
+    {\normalfont}
+    {0pt}
+    {\bfseries}
+    {\newline\indent}
+    {0pt}
+    {\thmname{#1}\thmnumber{ #2}\thmnote{ \textbf{[#3]}}}
+\theoremstyle{breakstyle}
+\newtheorem{exercise}{Exercise}[section]
+\newtheorem{remark}{Remark}[section]
+
+\let\dim\relax
+\DeclareMathOperator{\dim}{Dim}
+\DeclareMathOperator{\Char}{Char}
+\DeclareMathOperator{\ad}{Ad}
+\DeclareMathOperator{\tr}{Tr}
+
+\title{Chapter 2: Semisimple Lie Algebras}
+\author{Flandre}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\setcounter{section}{3}
+\section{Theorems of Lie and Cartan}
+
+\begin{exercise}[The hint literally proved everything\ldots ]
+\end{exercise}
+
+\begin{exercise}[Trivial]
+    Because from $\dim{V}<\Char{F}$, we can obtian $\lambda\left( \left[ x,y
+    \right]  \right) =0$ from $n\lambda\left( \left[ x,y \right]  \right) =0$.
+\end{exercise}
+
+\section{\emph{Killing} form}
+\begin{exercise}
+    $L$ nilpotent implies $\ad{L}\cong L /Z(L)$ nilpotent. Consider
+    $\ad{L}\subseteq \mathfrak{gl}{V}$, it's a subalgebra consisting of
+    nilpotent elements. So by \emph{Engel's Theorem} in \emph{Corollary 3.3},
+    every elements in $\ad{L}$ can be simultaneously be
+    strict-upper-trigangularized.
+
+    Hence,
+    $$
+    \kappa{\left( x,y \right) }=0
+    $$
+    \qed
+\end{exercise}
+
+\begin{exercise}
+    Let $S$ be the radical of the \emph{Killing} form.
+    \begin{enumerate}[label=({\roman*})]
+        \item $\left( \Leftarrow  \right) $:
+            $\forall x\in [L,L],\forall y\in L$, we have $x\in \left[ L,L
+            \right] \subseteq S$, i.e.
+            $$
+            \kappa{\left( x,y \right) }=0
+            $$
+            By \emph{Cartan's Criterion}, $L$ is solvable.
+        \item $\left( \Rightarrow  \right) $:
+            Since $L$ solvable, $\ad{L}$ is solvable. Now use \emph{Cartan's
+            Criterion} we'll get
+            $$
+            \kappa\left( \left[ L,L \right] L \right) =0
+            .$$
+            So $\left[ L,L \right] \subseteq S$.
+    \end{enumerate}
+    \qed
+\end{exercise}
+
+\begin{exercise}
+    W.l.o.g. we can pick out a basis $\left\{ x,y \right\} $ of L such that 
+    $$
+    \left[ x,y \right] =x
+    $$
+    Now $\ad{x},\ad{y}$ acts on $\left\{ x,y \right\} $ by
+    $$
+    \begin{bmatrix} 
+        0 &1\\
+        0 &0
+    \end{bmatrix} 
+    \text{and}
+    \begin{bmatrix} 
+        -1 &0\\
+        0  &0
+    \end{bmatrix} 
+    $$
+    Therefore
+    $$
+    \begin{bmatrix} 
+        \kappa{\left( x,x \right) } &\kappa{\left( x,y \right) }\\
+        \kappa{\left( y,x \right) } &\kappa{\left( y,y \right) }
+    \end{bmatrix} 
+    =
+    \begin{bmatrix} 
+        0 &0\\
+        0 &1
+    \end{bmatrix} 
+    $$
+    hence nondegenerate.
+\end{exercise}
+
+\begin{exercise}[Skipped]
+\end{exercise}
+
+\begin{exercise}
+\end{exercise}
+
+\begin{exercise}
+\end{exercise}
+
+\begin{exercise}
+\end{exercise}
+
+\begin{exercise}
+    Because those semisimple and nilpotent parts can be obtained from algebra
+    $F[L]$ or $F[L_{k}]$, and we know the multiplication of any two of those
+    simple ideals is $0$, i.e. "orthogonal" to some extent.
+\end{exercise}
+
+\section{Complete reducibility of representations}
+\begin{exercise}[Pure calculation, skipped]
+\end{exercise}
+
+\begin{exercise}
+    Use induction on the dimension of $V$, trivial.
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+\begin{exercise}
+    
+\end{exercise}
+
+
+\end{document}
